@@ -2,7 +2,7 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-This repo dogfoods less_tokens. The toolkit source lives in `less_tokens/`; see [less_tokens/CLAUDE.md](less_tokens/CLAUDE.md) for project architecture, commands, and tests. Deployed copies (`tools/`, `schema/`, `.claude/hooks/`, `caveman/`, `index.db`) are installed at this root and wired via `.claude/settings.json`.
+This repo exists solely to dogfood and test less_tokens installation. No other purpose. The toolkit source lives in `less_tokens/`; see [less_tokens/CLAUDE.md](less_tokens/CLAUDE.md) for project architecture, commands, and tests. Deployed copies (`tools/`, `schema/`, `.claude/hooks/`, `caveman/`, `index.db`) are installed at this root and wired via `.claude/settings.json`.
 
 Search before Read: indexed source lives in `tools/` and `schema/`. Run `.venv/bin/python tools/search.py "query"` before reading those files (search-first hook enforces a 300s window).
 
